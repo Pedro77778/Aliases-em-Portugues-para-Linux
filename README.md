@@ -38,16 +38,16 @@ alias | grep listar
 Se aparecer alias listar='ls', está ativo. Vale para todo terminal novo a partir daí.
 
 #### Exemplos
-listar
-listar-tudo-detalhado
-mudar-diretorio ~/scripts
-diretorio-atual
-criar-diretorio-com-pais estudos/linux/aulas
-procurar-texto-na-pasta-inteira "sudo" ~/scripts
-espaco-livre-no-disco
-memoria-ram-livre
-executar-como-administrador apt update
-manual-do-comando ls
+- listar
+- listar-tudo-detalhado
+- mudar-diretorio ~/scripts
+- diretorio-atual
+- criar-diretorio-com-pais estudos/linux/aulas
+- procurar-texto-na-pasta-inteira "sudo" ~/scripts
+- espaco-livre-no-disco
+- memoria-ram-livre
+- executar-como-administrador apt update
+- manual-do-comando ls
 
 
 
