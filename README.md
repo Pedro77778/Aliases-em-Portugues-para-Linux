@@ -52,7 +52,7 @@ Se aparecer alias listar='ls', está ativo. Vale para todo terminal novo a parti
 
 
 ### Lista completa
-#### São 53 aliases, agrupados em:
+#### São 52 aliases, agrupados em:
 Navegação e arquivos: listar, criar, copiar, mover, remover, procurar, mostrar.
 Sistema e processos: processos, disco, memória, data, usuário.
 Permissões e dono: permissão, dono, administrador, grupos.
@@ -64,5 +64,7 @@ O arquivo aliases-portugues.sh tem todos, comentados por grupo.
 ### Aviso honesto
 Alias é conforto pessoal, não muda o sistema.
 Em servidor de outra pessoa, em script e em prova, o nome que vale é o original em inglês. Use o português no dia a dia, mas mantenha o inglês na cabeça.
-Licença
+
+
+### Licença
 Uso livre. Copie, adapte os nomes ao seu jeito e compartilhe.
