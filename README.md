@@ -1,6 +1,6 @@
 # Aliases-em-Portugues-para-Linux
 
-
+Não sabe o que é alias? Leia [O que são aliases](OQueSaoAliases.md).
 
 ### Comandos do Linux com nome completo em português, sem abreviação.
 Em vez de decorar ls, mkdir e rm -ri, você digita o que quer fazer:
