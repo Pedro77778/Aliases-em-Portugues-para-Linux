@@ -1,0 +1,1 @@
+# Aliases-em-Portugues-para-Linux
