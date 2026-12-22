@@ -1,5 +1,7 @@
 # Aliases-em-Portugues-para-Linux
 
+
+
 ### Comandos do Linux com nome completo em português, sem abreviação.
 Em vez de decorar ls, mkdir e rm -ri, você digita o que quer fazer:
 listar
@@ -9,13 +11,15 @@ remover-pasta-inteira-confirmando projetos
 ### Por quê
 Os comandos do Linux são abreviações do inglês: ls vem de list, mkdir de make directory, rm de remove.
 Para quem está aprendendo, o nome em português deixa claro o que o comando faz, antes de executar.
-Regra dos nomes
+
+#### Regra dos nomes
 Cada nome diz exatamente o que o comando faz, sem prometer a mais:
 Se o comando pede confirmação, o nome diz que confirma: remover-pasta-inteira-confirmando.
 Se o comando só pede e pode ser recusado, o nome diz que pede: pedir-para-processo-encerrar.
 Se o comando faz duas coisas, o nome diz as duas: mover-ou-renomear.
 Se o comando atualiza só a lista, o nome não diz que atualiza tudo: atualizar-lista-de-pacotes.
 Nome enganoso em comando que apaga arquivo é armadilha. Aqui, não.
+
 
 
 ### Instalação
@@ -45,6 +49,8 @@ memoria-ram-livre
 executar-como-administrador apt update
 manual-do-comando ls
 
+
+
 ### Lista completa
 #### São 53 aliases, agrupados em:
 Navegação e arquivos: listar, criar, copiar, mover, remover, procurar, mostrar.
@@ -52,6 +58,7 @@ Sistema e processos: processos, disco, memória, data, usuário.
 Permissões e dono: permissão, dono, administrador, grupos.
 Rede e pacotes: conexão, download, atualizar, instalar, remover pacote.
 O arquivo aliases-portugues.sh tem todos, comentados por grupo.
+
 
 
 ### Aviso honesto
